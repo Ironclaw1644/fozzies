@@ -5,10 +5,12 @@ import { BreadcrumbJsonLd, LANDING_LINK_CLASS as L, LandingFaq } from "@/compone
 import { BOOK, BOOK_FACT_LINE, BOOK_FAQ, bookJsonLd } from "@/lib/book";
 
 const DESCRIPTION =
-  "People Matter is the memoir of Jason Head, chef-owner of Fozzie's Dining in Cookeville, TN: love, loss, prison, redemption. Paperback, hardcover, Kindle.";
+  "A Southern chef's Christian memoir of prison, forgiveness and second chances. People Matter by Jason Head, in large-print paperback, hardcover and Kindle.";
+
+const PAGE_TITLE = "People Matter by Jason Head | Christian Redemption Memoir";
 
 export const metadata: Metadata = {
-  title: "People Matter: A Memoir by Jason Head",
+  title: { absolute: PAGE_TITLE },
   description: DESCRIPTION,
   alternates: {
     canonical: BOOK.path,
@@ -18,11 +20,11 @@ export const metadata: Metadata = {
     title: "People Matter: A Memoir of Love, Loss, Redemption, and Leadership by Jason Head",
     description: DESCRIPTION,
     url: BOOK.path,
-    images: [{ url: BOOK.cover, width: 1000, height: 1499, alt: "Cover of People Matter by Jason Head" }],
+    images: [{ url: BOOK.cover, width: 938, height: 1500, alt: "Cover of People Matter by Jason Head" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "People Matter: A Memoir by Jason Head",
+    title: PAGE_TITLE,
     description: DESCRIPTION,
     images: [BOOK.cover],
   },
@@ -59,7 +61,7 @@ export default function PeopleMatterPage() {
 
       <section className="grid items-center gap-10 md:grid-cols-12">
         <div className="md:col-span-5">
-          <div className="relative mx-auto aspect-[1000/1499] w-full max-w-[220px] shadow-xl sm:max-w-sm">
+          <div className="relative mx-auto aspect-[938/1500] w-full max-w-[220px] shadow-xl sm:max-w-sm">
             <Image
               src={BOOK.cover}
               alt="Cover of People Matter: A Memoir of Love, Loss, Redemption, and Leadership by Jason Head"
@@ -72,7 +74,7 @@ export default function PeopleMatterPage() {
         </div>
 
         <div className="md:col-span-7">
-          <p className="text-[11px] tracking-[0.18em] text-softgray">A MEMOIR BY CHEF JASON HEAD</p>
+          <p className="text-[11px] tracking-[0.18em] text-softgray">A CHRISTIAN MEMOIR BY CHEF JASON HEAD</p>
           <h1 className="mt-3 font-serif text-4xl text-charcoal sm:text-5xl">People Matter</h1>
           <p className="mt-2 font-serif text-xl text-charcoal/80 sm:text-2xl">{BOOK.subtitle}</p>
           <div className="mt-6 h-px w-24 bg-warmgold"></div>
@@ -119,6 +121,81 @@ export default function PeopleMatterPage() {
       </section>
 
       <section className="mx-auto mt-8 max-w-3xl border border-charcoal/10 bg-cream p-6 shadow-sm sm:p-8">
+        <h2 className="font-serif text-2xl text-charcoal sm:text-3xl">A Christian Memoir That Starts at the Supper Table</h2>
+        <p className="mt-4 leading-7 text-softgray">
+          Jason&apos;s story of redemption starts long before prison, in a kitchen in Birmingham, Alabama, with chicken
+          roasting in the oven and a family where, as Jason writes, &ldquo;eating dinner together wasn&apos;t
+          optional.&rdquo; His parents built their home around their faith, and there was always room for one more child
+          at the table.
+        </p>
+        <blockquote className="mt-6 border-l-2 border-warmgold pl-5">
+          <p className="font-serif text-xl leading-8 text-charcoal">
+            &ldquo;Most of all, thank You, Jesus, my Savior and Friend. When I couldn&apos;t see a future, You never
+            stopped writing one.&rdquo;
+          </p>
+          <footer className="mt-2 text-sm text-softgray">Jason Head, from the Acknowledgments</footer>
+        </blockquote>
+        <p className="mt-6 leading-7 text-softgray">
+          He doesn&apos;t use that faith to skip the hard parts. The second chapter is called &ldquo;The Lie That
+          Followed Me.&rdquo; And when he had little left, it was people in Cookeville who gave him beds, lamps and kitchen supplies. &ldquo;You furnished more than an apartment,&rdquo; he tells them. &ldquo;You furnished
+          hope.&rdquo;
+        </p>
+      </section>
+
+      <section className="mx-auto mt-8 max-w-3xl border border-charcoal/10 bg-cream p-6 shadow-sm sm:p-8">
+        <h2 className="font-serif text-2xl text-charcoal sm:text-3xl">Who This Book Is For</h2>
+        <ul className="mt-5 space-y-4 leading-7 text-softgray">
+          <li>
+            <strong className="font-medium text-charcoal">Anyone starting over.</strong> After a divorce, a lost career,
+            a conviction, or the day you hit rock bottom.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Men carrying shame.</strong> Jason writes as a husband and father whose own choices and lies cost him his marriage and his freedom.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Families of someone in prison.</strong> It shows what it meant
+            to the man inside when people kept showing up.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Church groups and prison ministries.</strong> A true story
+            about forgiveness and second chances, at 187 large-print pages.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Readers of chef memoirs.</strong> Jason cooks for a living now, and chapter one traces his idea of hospitality back to his parents&apos; table.
+          </li>
+        </ul>
+        <div className="mt-8">
+          <BuyButtons placement="who-for" />
+        </div>
+      </section>
+
+      <section className="mx-auto mt-8 max-w-3xl border border-charcoal/10 bg-cream p-6 shadow-sm sm:p-8">
+        <h2 className="font-serif text-2xl text-charcoal sm:text-3xl">How to Send This Book to Someone in Prison</h2>
+        <p className="mt-4 leading-7 text-softgray">
+          A book mailed from your house can be turned away, so check these before you order.
+        </p>
+        <ol className="mt-5 list-decimal space-y-3 pl-5 leading-7 text-softgray">
+          <li>
+            <strong className="font-medium text-charcoal">Pick the paperback.</strong> Under{" "}
+            <a href="https://www.law.cornell.edu/cfr/text/28/540.71" target="_blank" rel="noopener" className={L}>
+              federal prison rules
+            </a>
+            , hardcovers may only come from a publisher, book club or bookstore. Minimum and low security prisons accept
+            paperbacks from any source. Medium security, high security and administrative prisons hold paperbacks to the hardcover rule.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Ask the mailroom about Amazon.</strong> State prisons and
+            county jails set their own rules. Call or check the facility&apos;s website to see if it accepts books
+            shipped from Amazon.
+          </li>
+          <li>
+            <strong className="font-medium text-charcoal">Ship it new and address it exactly.</strong> Send it straight
+            from the seller, using the name, ID number and mailing address the facility gives you.
+          </li>
+        </ol>
+      </section>
+
+      <section className="mx-auto mt-8 max-w-3xl border border-charcoal/10 bg-cream p-6 shadow-sm sm:p-8">
         <h2 className="font-serif text-2xl text-charcoal sm:text-3xl">From the Author to the Kitchen</h2>
         <p className="mt-4 leading-7 text-softgray">
           Jason Head is the chef and owner of Fozzie&apos;s Dining in Cookeville, Tennessee. Born and raised in
@@ -157,6 +234,8 @@ export default function PeopleMatterPage() {
           <dd className="text-charcoal">Paperback (large print, {BOOK.pages} pages), hardcover, Kindle</dd>
           <dt className="text-softgray">ISBN-13 (paperback)</dt>
           <dd className="text-charcoal">979-8192638293</dd>
+          <dt className="text-softgray">ISBN-13 (hardcover)</dt>
+          <dd className="text-charcoal">979-8192319925</dd>
           <dt className="text-softgray">Language</dt>
           <dd className="text-charcoal">{BOOK.language}</dd>
         </dl>

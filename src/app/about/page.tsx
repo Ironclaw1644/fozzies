@@ -165,7 +165,7 @@ export default function AboutPage() {
       <div className="mt-16 max-w-3xl border-l-2 border-warmgold pl-6 text-charcoal leading-8">
         <p className="text-sm uppercase tracking-widest text-softgray">The Book</p>
         <p className="mt-2">
-          Jason tells the rest of his story, including the fall, prison and the long road back, in his memoir{" "}
+          Jason tells the rest of his story, including the fall, prison and the long road back, in his Christian memoir{" "}
           <a href={BOOK.path} className="underline decoration-gold/70 underline-offset-4 hover:text-charcoal">
             <em>People Matter: A Memoir of Love, Loss, Redemption, and Leadership</em>
           </a>

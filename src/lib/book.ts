@@ -4,13 +4,15 @@ import { SITE_URL } from "@/lib/siteUrl";
 // Chef Jason's memoir. Facts are copied from the Amazon listing (checked
 // 2026-10-28), never paraphrased into new claims: the page, the Book JSON-LD and
 // /llms.txt all repeat them, so a wrong detail here spreads to search and AI answers.
+// "Christian memoir" and the quotes on the page come from the free Amazon sample
+// (Acknowledgments and Chapter One, read 2026-12-17). Keyword picks: SpyFu, 2026-12-17.
 export const BOOK = {
   title: "People Matter",
   subtitle: "A Memoir of Love, Loss, Redemption, and Leadership",
   fullTitle: "People Matter: A Memoir of Love, Loss, Redemption, and Leadership",
   author: "Jason Head",
   path: "/people-matter",
-  cover: "/book/people-matter-cover.jpg",
+  cover: "/book/people-matter-jason-head.jpg",
   publisher: "Independently published",
   datePublished: "2026-08-14",
   datePublishedDisplay: "August 14, 2026",
@@ -33,6 +35,7 @@ export const BOOK = {
       price: "19.99",
       url: "https://www.amazon.com/dp/B0HF9V776R",
       asin: "B0HF9V776R",
+      isbn: "9798192319925",
       schemaFormat: "https://schema.org/Hardcover",
     },
     {
@@ -50,7 +53,7 @@ export const BOOK_URL = `${SITE_URL}${BOOK.path}`;
 
 /** The one quotable sentence about the book. Opens the book page and its /llms.txt section. */
 export const BOOK_FACT_LINE =
-  "People Matter: A Memoir of Love, Loss, Redemption, and Leadership is the 2026 memoir by Jason Head, chef and owner of Fozzie's Dining in Cookeville, Tennessee, about losing his career, marriage and freedom, his time in prison, and the long road back.";
+  "People Matter: A Memoir of Love, Loss, Redemption, and Leadership is the 2026 Christian memoir by Jason Head, chef and owner of Fozzie's Dining in Cookeville, Tennessee, about losing his career, marriage and freedom, his time in prison, and the faith and people that brought him back.";
 
 export const BOOK_FAQ: LandingFaqItem[] = [
   {
@@ -62,6 +65,20 @@ export const BOOK_FAQ: LandingFaqItem[] = [
     question: "What is People Matter about?",
     answer:
       "It is Jason Head's memoir of losing almost everything: a series of choices, lies and consequences led to a criminal conviction and prison, and with them the loss of his marriage, his freedom and the future he had pictured for his children. It follows what he learned in confinement and the long road back, and the people who stayed.",
+  },
+  {
+    question: "Is People Matter a Christian book?",
+    answer:
+      "It is a Christian memoir rather than a devotional or Bible study. Jason grew up in a church family in Birmingham, Alabama, and the book's first line of thanks is to “Jesus, my Savior and Friend.” Faith, grace and forgiveness run through the story, next to honest chapters about lies, shame and prison.",
+  },
+  {
+    question: "Is it a good book for someone in prison, or just home?",
+    answer:
+      "Jason wrote it as a man who has served time himself, and it deals directly with regret, shame, fatherhood and rebuilding a life. If you are sending a copy inside, check the facility's mail rules first, because many only accept books that come straight from a publisher or bookstore.",
+  },
+  {
+    question: "Is People Matter available in large print?",
+    answer: "Yes. The paperback is a large-print edition, 187 pages, $14.99 on Amazon.",
   },
   {
     question: "Where can I buy People Matter?",
@@ -98,8 +115,8 @@ export function bookJsonLd() {
     publisher: { "@type": "Organization", name: BOOK.publisher },
     datePublished: BOOK.datePublished,
     inLanguage: "en",
-    genre: BOOK.genre,
-    about: ["Redemption", "Fatherhood", "Forgiveness", "Faith", "Leadership", "Second chances"],
+    genre: [BOOK.genre, "Christian memoir"],
+    about: ["Redemption", "Christian faith", "Prison", "Forgiveness", "Fatherhood", "Leadership", "Second chances"],
     description: BOOK_FACT_LINE,
     workExample: BOOK.formats.map((f) => ({
       "@type": "Book",
